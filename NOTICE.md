@@ -10,4 +10,4 @@
 
 ## 本人原创部分
 
-`提示词：.txt`、整理结构与本声明等由 midi-HL 原创的内容，按 MIT + NO CLAUDE License (MITNC-1.0) 授权，见 LICENSE。LICENSE 不适用于上述小米官方文档原文。
+`提示词：.txt`、整理结构与本声明等由 midi-HL 原创的内容，按 MIT License 授权，见 LICENSE。LICENSE 不适用于上述小米官方文档原文。
