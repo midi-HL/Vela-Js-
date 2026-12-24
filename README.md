@@ -4,4 +4,4 @@
 
 - 官方文档原文版权归小米所有，本仓仅作归档，详见 [NOTICE.md](NOTICE.md)。
 - 官方在线文档：https://iot.mi.com/vela/quickapp/zh/
-- 本人原创的提示词与整理内容按 MITNC-1.0 授权，见 [LICENSE](LICENSE)。
+- 本人原创的提示词与整理内容按 MIT 授权，见 [LICENSE](LICENSE)。
